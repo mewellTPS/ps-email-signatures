@@ -41,13 +41,14 @@ PEOPLE = {
     # Email only until the phone situation is sorted; no personal cells (Michael, 2026-11-09)
     "laya": ("Laya Nawabit", "Business Operations &amp; Development Coordinator", "(813) 508-8694"),   # Michael, 2026-11-10
     "alyssa": ("Alyssa Baker", "Administrative Support", ""),
+    "wilfredo": ("Wilfredo Morales", "Client Coordination Team", "(813) 971-8770"),   # ACE main line (Michael, 2026-11-30)
 }
-OFFICE_LINE = {"kelly"}   # label O: (office) instead of P:
+OFFICE_LINE = {"kelly", "wilfredo"}   # label O: (office) instead of P:
 
 # Above the signature: a blank line so it isn't pushed against the email, plus an optional closer in
 # Outlook's body font (Michael, 2026-10-30). Nan keeps her own "Thanks, Nan" in Outlook: fonts aren't
 # sent with mail, so her Lucida Handwriting only shows where it is installed (Nan, 2026-10-30).
-SIGNOFF = {"brady": "Thanks,", "nan": None, "ryan": None, "patty": "Thanks,", "laya": "Service Simplified,", "alyssa": "Thanks,"}
+SIGNOFF = {"brady": "Thanks,", "nan": None, "ryan": None, "patty": "Thanks,", "laya": "Service Simplified,", "alyssa": "Thanks,", "wilfredo": None}
 # No phone line: Ryan asked for his cell to be removed (Michael, 2026-11-03). Email takes its top margin.
 NO_PHONE = {"ryan", "patty", "alyssa"}
 # No job title line (Michael, 2026-11-05). The email line keeps its 8px top margin below the name.
@@ -83,6 +84,7 @@ RULES = [
     ("ACE - Laya Nawabit", "lnawabit@acesepticandwaste.com", ("ace", "laya"), ""),
     ("PS - Laya Nawabit", "lnawabit@purple-standard.com", ("ps", "laya"), ""),
     ("PS - Alyssa Baker", "abaker@purple-standard.com", ("ps", "alyssa"), ""),
+    ("ACE - Wilfredo Morales", "wmorales@acesepticandwaste.com", ("ace", "wilfredo"), "Phone is ACE's main office line, labelled O:."),
 ]
 
 
